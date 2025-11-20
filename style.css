@@ -1,0 +1,108 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Google Sans Code', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6rem;
+    /* padding: 20px; */
+}
+header{
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+header nav ul{
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+   
+}
+header nav ul li{
+    display: inline;
+    margin: 0 10px;
+}
+header nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    text-align: right;
+}
+header h1{
+    margin-bottom: 10px;
+}
+header img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    display: block;
+}
+header p{
+    font-size: 1.2rem;
+    color: cyan;
+    display: inline;
+}
+section{
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+section h2{
+    margin-bottom: 10px;
+    color: #35424a;
+}
+section p{
+    margin-bottom: 10px;
+    color: rgb(220, 136, 20);
+}
+section ul{
+    list-style-type: square;
+    margin-left: 20px;
+}
+section form{
+    display: flex;
+    flex-direction: column;
+}
+section form label{
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+section form input,
+section form textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    max-width: 100%;
+}
+section form button{
+    padding: 10px;
+    background-color: #042f06;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    max-width: 150px;
+}
+section form button:hover{
+    background-color: #fb0e0e;
+}
+footer{
+    text-align: center;
+    padding: 10px 0;
+    background-color: #35424a;
+    color: #ffffff;
+    margin-top: 20px;
+}
