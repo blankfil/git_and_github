@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        p{
+            transform: translateY(16px);
+            animation: pointdown 1000ms infinite alternate-reverse;
+        }
+        /* p::before{
+            content: "Hello it's me ";
+            color: red;
+            margin: 8px;
+            background-color: yellow;
+        }
+        p::after {
+            content: " Goodbye!";
+            color: blue; */
+        
+        @keyframes pointdown{
+
+            0%{
+                transform: translateY(0px);
+            }
+           
+            100%{
+                transform: translateY(20px);
+            }
+        }
+
+    </style>
+    <title>CSS Crash Course</title>
+  </head>
+  <body>
+   <p>Manyara</p>
+
+    
+  </body>
+</html>
